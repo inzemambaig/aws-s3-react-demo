@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-const API_BASE = "http://inze-demo-test.s3-website-us-east-1.amazonaws.com/api/customers";
+const API_BASE = "http://my-load-balancer-240561332.us-east-1.elb.amazonaws.com/api/customers";
 
 function App() {
   const [customers, setCustomers] = useState([]);
